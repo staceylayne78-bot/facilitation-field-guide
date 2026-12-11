@@ -2,7 +2,7 @@
 
 Ten workshops written out minute by minute, plus the method for assembling your own.
 
-**Read it:** [staceylayne78-bot.github.io/run-of-show-book](https://staceylayne78-bot.github.io/run-of-show-book/)
+**Read it:** [staceylayne78-bot.github.io/facilitation-field-guide](https://staceylayne78-bot.github.io/facilitation-field-guide/)
 
 ---
 
